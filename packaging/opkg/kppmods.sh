@@ -1,6 +1,6 @@
 #!/bin/sh
 # Name: KPP Mods
-# Author: KPP Mods
+# Author: katadelos
 # kppmods package launcher
 set -eu
 mkdir -p /var/run/kppmods
